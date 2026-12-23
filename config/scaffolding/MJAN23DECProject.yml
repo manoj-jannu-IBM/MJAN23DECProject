@@ -7,11 +7,6 @@ packages:
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
   gitBranch: main
-- name: DADA_GlobalVariable1
-  gitServerName: SIQAGitHubTest
-  gitUrl: https://github.com/manoj-jannu-IBM
-  gitUsername: manoj-jannu-IBM
-  gitBranch: main
 - name: DADA_RefDataDocTypeTests
   gitServerName: SIQAGitHubTest
   gitUrl: https://github.com/manoj-jannu-IBM
