@@ -1,0 +1,10 @@
+version: "1.0"
+projectName: MJAN23DECProject
+runtimes:
+- runtimeAlias: MJAN23Dec
+  assets:
+  - name: DAFInvoke
+    type: workflow
+    uid: fl46fd44d7250c9331d16c43
+    stepId: a0
+    reference: project.mjan23dec.integrations:readGV
