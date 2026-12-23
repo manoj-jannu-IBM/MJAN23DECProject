@@ -26,10 +26,23 @@ packages:
   gitUsername: manoj-jannu-IBM
   gitBranch: main
 - name: WmSalesforceProvider
+  version: 10.7.0.0.71
   wpmServer: https://packages.webmethods.io
   wpmRegistry: supported
 services:
 - serviceName: project.mjan23dec.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:SFRanjit
+  packages:
+  - name: MJAN23DECProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: project.mjan23dec.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:SFRima
   packages:
   - name: MJAN23DECProject
     version: "1.0"
@@ -130,87 +143,165 @@ services:
   - name: DADA_RefDataDocTypeTests
     version: "1.0"
 configurationVariables:
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.readTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth.consumerId
+  : 3MVG97L7PWbPq6Uyep76O9fpPy2_uHcvG1f.M13oVezKgr7BCIES_ekum5zVVOtSUzassuRByKdQPlSLgiA5_
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.poolable
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.httpContentCharSet
+  : ISO-8859-1
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.followServerRedirects
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.sessionExpiry
+  : "14"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.connectionEnabled
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.authSchemeType
+  : none
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.readTimeout
+  : "180000"
+  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.authorizationHeaderPrefix
+  : Bearer
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.authorizationHeaderInTokenRefresh
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.socketLinger
+  : "-1"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.rh.requestHeaderValues
+  : "text/xml,login"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.scope
+  : offline_access api refresh_token
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.retryIfRequestSentOk
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.connectTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.serverRedirectMax
+  : "5"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.useChunking
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.authenticationServerUrl
+  : https://login.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.minimumPoolSize
+  : "1"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.socketLinger
   : "-1"
   jdbcfunc.SAPTxStore.failFastMode: false
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.retryCount
   : "3"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.minimumPoolSize
-  : "1"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.keepAliveInterval
   : "300000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.idleTimeout
+  : "-1"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.useExpectCont
   : "false"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.httpContentCharSet
-  : ISO-8859-1
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.refreshToken
+  : "{AES}EQHy/XAuhQ5jza5ZKR2OX2aRG9b0kW9rPMXAkNSljzgsQVHUP6oWl21IzdJmxjTyG5/wpUEaX25O0N2KvUR4xBJAH+kkGCihHXguHLPhOkVRbsXyBebXXytmv/3IY8IJ"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.connectTimeout
   : "180000"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.followServerRedirects
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.retryCount
+  : "3"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.retryIfRequestSentOk
   : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.providerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/Soap/u/53.0
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.password
   : "{AES}Z2x8TZKL2wXwNfCC+GStMg=="
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.socketStaleCheck
-  : "true"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.sessionExpiry
-  : "14"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.sockBuffSize
   : "8192"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.connectionEnabled
-  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cx.grant_type
+  : refresh_token
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.rh.requestHeaderNames
   : "Content-Type,SOAPAction"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.userAgent
   : Cloudstreams
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.validateAfterInactivity
   : "1000"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.authSchemeType
-  : none
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.blockTimeout
-  : "1000"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.tcpNoDelay
-  : "false"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.readTimeout
-  : "180000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.timeoutType
+  : auto
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.idleTimeout
   : "-1"
-  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.reuseAddr
-  : "false"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.preemptiveAuthEnabled
   : "false"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.providerUrl
   : https://d28000001je2ueac-dev-ed.my.salesforce.com/services/Soap/u/53.0
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.poolIncrementSize
-  : "1"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth.consumerSecret
+  : "{AES}AicILy8RyQFZ+0UWhsR8Et2hvNk13xGJI6AFcnbCu2j287dmuXi8hSkBMsBkYj3Si2a/NtjE1J31e6P02a6nQWmK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.accessTokenRefreshURLRequest
+  : Body Query String
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.startupRetryCount
   : "0"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.enableCompression
-  : "false"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.rh.requestHeaderValues
-  : "text/xml,login"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.authorizationServerUrl
+  : https://login.salesforce.com/services/oauth2/authorize
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.username
   : cspro@softwareag.com
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.refreshAccessToken
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.connectionEnabled
+  : "true"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.startupBackoffSecs
   : "10"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.allowCircularRedirects
   : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.blockTimeout
+  : "1000"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.enableSNI
   : "true"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.retryIfRequestSentOk
-  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth.accessToken
+  : "{AES}dHW1JP6pNt3N5J6D4loNv0FAgIbNZikz91Oey6JuQfLg9nNJIUyPx5Jz/s/0X6Jky9eul8R9syVcQjEVEtwi5vdF4/7KOeLwFsLWcSpg9g13V6O1oaPTpoScEnJ8zluAky4zIB89Go9LgUhYbnbch2mK1wuN3U1rA1B0VhuZoUw="
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.hostnameVerifier
   : org.apache.http.conn.ssl.DefaultHostnameVerifier
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.timeoutType
   : fixed
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.maximumPoolSize
-  : "10"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.poolable
   : "true"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.serverRedirectMax
-  : "5"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.cn.sockBuffSize
+  : "8192"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.expireTimeout
   : "1000"
-  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.useChunking
-  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.expireTimeout
+  : "1000"
   ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.protocolVersion
   : HTTP/1.1
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRima.oauth_v20.accessTokenRefreshURL
+  : https://login.salesforce.com/services/oauth2/token
