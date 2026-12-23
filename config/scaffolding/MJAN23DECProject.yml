@@ -14,16 +14,69 @@ packages:
   gitUsername: manoj-jannu-IBM
   gitBranch: main
 - name: DADA_GlobalVariable1
+  version: "1.0"
   gitServerName: SIQAGitHubTest
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
   gitBranch: main
 - name: DADA_RefDataDocTypeTests
+  version: "1.0"
   gitServerName: SIQAGitHubTest
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
   gitBranch: main
+- name: WmSalesforceProvider
+  wpmServer: https://packages.webmethods.io
+  wpmRegistry: supported
 services:
+- serviceName: project.mjan23dec.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:SFRanjit
+  packages:
+  - name: MJAN23DECProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: project.mjan23dec.integrations:SF_TPP_Test
+  packages:
+  - name: MJAN23DECProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: SIQACloudStreamsTests:connetorOperations
+  packages:
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+- serviceName: SIQACloudStreamsTests:createAccountConnectorService
+  packages:
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+- serviceName: SIQACloudStreamsTests:retrieveAccountConnectorService
+  packages:
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+- serviceName: SIQACloudStreamsTests:deleteAccountConnectorService
+  packages:
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
 - serviceName: project.mjan23dec.integrations:debugtest
   packages:
   - name: MJAN23DECProject
@@ -34,10 +87,130 @@ services:
     version: 10.7.0.0.71
   - name: SIQACloudStreamsTests
     version: "1.0"
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
 - serviceName: pub.flow:debugLog
   packages:
   - name: WmPublic
     version: 11.1.0.0.2110
+- serviceName: project.mjan23dec.integrations:readGV
+  packages:
+  - name: MJAN23DECProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: GB_1:readGlobalvariable
+  packages:
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+- serviceName: pub.globalVariable:getGlobalVariable
+  packages:
+  - name: WmPublic
+    version: 11.1.0.0.2110
+- serviceName: project.mjan23dec.integrations:refDataTest
+  packages:
+  - name: MJAN23DECProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: DADA_RefDataDocTypeTests.refdata:PersonRefData
+  packages:
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
 configurationVariables:
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.socketLinger
+  : "-1"
   jdbcfunc.SAPTxStore.failFastMode: false
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.retryCount
+  : "3"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.useExpectCont
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.httpContentCharSet
+  : ISO-8859-1
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.connectTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.followServerRedirects
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.password
+  : "{AES}Z2x8TZKL2wXwNfCC+GStMg=="
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.sessionExpiry
+  : "14"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.sockBuffSize
+  : "8192"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.connectionEnabled
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.rh.requestHeaderNames
+  : "Content-Type,SOAPAction"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.userAgent
+  : Cloudstreams
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.authSchemeType
+  : none
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.readTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.idleTimeout
+  : "-1"
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.preemptiveAuthEnabled
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.providerUrl
+  : https://d28000001je2ueac-dev-ed.my.salesforce.com/services/Soap/u/53.0
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.rh.requestHeaderValues
+  : "text/xml,login"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cr.username
+  : cspro@softwareag.com
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.allowCircularRedirects
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.retryIfRequestSentOk
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.timeoutType
+  : fixed
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.poolable
+  : "true"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.serverRedirectMax
+  : "5"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.useChunking
+  : "false"
+  ? cloudstreamsconnection.project..mjan23dec..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SFRanjit.pr.protocolVersion
+  : HTTP/1.1

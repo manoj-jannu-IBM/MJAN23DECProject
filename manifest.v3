@@ -12,17 +12,18 @@
     <value name="SIQACloudStreamsTests">1.0</value>
     <value name="DADA_GlobalVariable1">1.0</value>
     <value name="DADA_RefDataDocTypeTests">1.0</value>
+    <value name="WmSalesforceProvider">10.7.0.0.71</value>
   </record>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">18</value>
+  <value name="build">19</value>
   <null name="description"/>
   <value name="created_date">23-12-2026 06:52:06 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-12-23T07:20:53.67574755Z</value>
+  <value name="lastUpdated">2026-12-23T07:21:17.680712182Z</value>
   <value name="wmProjectId">fl56653c2286d2b220d2d161</value>
   <value name="creator">Manoj Jannu</value>
 </Values>
