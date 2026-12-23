@@ -9,17 +9,18 @@
   <null name="shutdown_services"/>
   <null name="replication_services"/>
   <record name="requires" javaclass="com.wm.util.Values">
+    <value name="SIQACloudStreamsTests">1.0</value>
   </record>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">11</value>
+  <value name="build">12</value>
   <null name="description"/>
   <value name="created_date">23-12-2026 06:52:06 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-12-23T07:06:31.120085667Z</value>
+  <value name="lastUpdated">2026-12-23T07:08:33.849027924Z</value>
   <value name="wmProjectId">fl56653c2286d2b220d2d161</value>
   <value name="creator">Manoj Jannu</value>
 </Values>
