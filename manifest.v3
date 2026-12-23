@@ -9,18 +9,17 @@
   <null name="shutdown_services"/>
   <null name="replication_services"/>
   <record name="requires" javaclass="com.wm.util.Values">
-    <value name="DADA_RefDataDocTypeTests">1.0</value>
   </record>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">7</value>
+  <value name="build">8</value>
   <null name="description"/>
   <value name="created_date">23-12-2026 06:52:06 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-12-23T07:02:03.275081674Z</value>
+  <value name="lastUpdated">2026-12-23T07:02:09.436404589Z</value>
   <value name="wmProjectId">fl56653c2286d2b220d2d161</value>
   <value name="creator">Manoj Jannu</value>
 </Values>
